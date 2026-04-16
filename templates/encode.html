@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Encode</title>
+        <link
+            rel="stylesheet"
+            href="{{ url_for('static', filename='style.css') }}"
+        />
+    </head>
+
+    <body>
+        <section class="hero">
+            <div class="glass">
+                <h1 style="font-size: 52px">ENCODE MESSAGE</h1>
+                <p>Hide your secret text inside an image</p>
+
+                <form method="POST" enctype="multipart/form-data">
+                    <input type="file" name="image" class="field" /><br /><br />
+
+                    <textarea
+                        name="message"
+                        placeholder="Enter secret message"
+                        class="field area"
+                    ></textarea
+                    ><br /><br />
+
+                    <input
+                        type="password"
+                        name="password"
+                        placeholder="Set password"
+                        class="field"
+                    /><br /><br />
+
+                    <button type="submit" class="btn">Encode Now</button>
+                    <a href="/" class="btn alt">Back</a>
+                </form>
+            </div>
+        </section>
+    </body>
+</html>

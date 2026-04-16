@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Decode</title>
+        <link
+            rel="stylesheet"
+            href="{{ url_for('static', filename='style.css') }}"
+        />
+    </head>
+
+    <body>
+        <section class="hero">
+            <div class="glass">
+                <h1 style="font-size: 52px">DECODE MESSAGE</h1>
+                <p>Upload encoded image and enter password</p>
+
+                <form method="POST" enctype="multipart/form-data">
+                    <input type="file" name="image" class="field" /><br /><br />
+
+                    <input
+                        type="password"
+                        name="password"
+                        placeholder="Enter password"
+                        class="field"
+                    /><br /><br />
+
+                    <button type="submit" class="btn">Reveal Message</button>
+                    <a href="/" class="btn alt">Back</a>
+                </form>
+            </div>
+        </section>
+    </body>
+</html>
